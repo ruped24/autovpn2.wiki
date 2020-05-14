@@ -1,3 +1,5 @@
+## [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
+
 ## Frequently Asked Questions
 
 > The default US servers seems to be slow to me, which country is the fastest?
