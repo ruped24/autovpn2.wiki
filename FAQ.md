@@ -1,1 +1,17 @@
-Welcome to the autovpn2 wiki!
+> The US seems to be slow to me, which country is the fastest?
+ 
+In my testing, Japan(JP) seems to be the fastest. Your mileage may vary(YMMV).
+
+> This seems slow.  Is there another "free" VPN that faster?
+
+That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is faster, YMMV.
+The auto-login script can be found [here](https://bitbucket.org/ruped24/autovpnbook/src/master/).
+
+> This is a technical question, Why Python 2.7???
+Ha ha,The true is, I didn't want to fight (lazy) with the byte to string conversions for this one off script.
+
+> What about Python3.x comparability?
+
+Personally I compile my python 2.x standalone scripts in to a Linux ELF 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
+
+To compile autovpn2.py to a Linux binary, Ex.$ [nuitka](http://nuitka.net/doc/user-manual.html) --standalone autovpn2.py. Then i run strip against said file. strip <file>.
