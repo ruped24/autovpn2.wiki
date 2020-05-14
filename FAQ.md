@@ -1,5 +1,5 @@
 ```diff
-- Note: The target platform is Linux 32bit or 64bit.
+- Note: The script defaults to the US servers.
 ```
 
 ## [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
