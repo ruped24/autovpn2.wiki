@@ -1,3 +1,5 @@
+## Frequently Asked Questions
+
 > The default US servers seems to be slow to me, which country is the fastest?
  
 In my testing, Japan(JP) seems to be the fastest. Your mileage may vary(YMMV).
@@ -15,4 +17,8 @@ Ha ha,The true is, I didn't want to fight (lazy) with the byte to string convers
 
 Personally I compile my python 2.x standalone scripts in to a Linux ELF 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
 
-To compile autovpn2.py to a Linux binary, Ex.$ [nuitka](http://nuitka.net/doc/user-manual.html) --standalone autovpn2.py. Then i run strip against said file. strip <file>.
+To compile autovpn2.py to a Linux binary, Ex.$ [nuitka](http://nuitka.net/doc/user-manual.html) --standalone autovpn2.py. Then I run strip against said file. strip <file>.
+
+> How safe are free VPN services?
+
+Well, I'll leave you with [this](https://lmgtfy.com/?q=How+safe+are+free+VPN+services%3F).
