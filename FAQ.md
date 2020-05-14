@@ -32,7 +32,7 @@ Then I run strip against said file. `$ strip autovpn2.py`.
 
 > What's with the name and the "2"?
 
-I wrote this as a replacement for the original autovpn written in go that's now in [Digital Haven](https://github.com/adtac/autovpn).
+I wrote this as a replacement for the original autovpn written in go that's now in Github's [Digital Haven](https://github.com/adtac/autovpn).
 
 The "2" is to not conflict with the original script if installed on said system. 
 
