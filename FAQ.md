@@ -30,7 +30,7 @@ To compile autovpn2.py to a Linux ELF binary:
 
  E.g.`$ apt install nuitka` then `$` [nuitka](http://nuitka.net/doc/user-manual.html) `--standalone autovpn2.py`. 
 
-Then I run strip against said file. `$ strip autovpn2.py`.
+Then I run strip against said file. `$ strip autovpn2.exe`.
 
 > What's with the name and the "2"?
 
