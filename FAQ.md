@@ -1,3 +1,7 @@
+```diff
+- Note: The target platform is Linux 32bit or 64bit.
+```
+
 ## [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
 
 ## Frequently Asked Questions
