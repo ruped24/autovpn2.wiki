@@ -18,9 +18,9 @@ Ha ha,The true is, I didn't want to fight (lazy) with the bytes to string conver
 
 Personally, I compile my python 2.x standalone scripts to a Linux ELF 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
 
-To compile autovpn2.py to a Linux binary, E.g.`$` [nuitka](http://nuitka.net/doc/user-manual.html) `--standalone autovpn2.py`. 
+To compile autovpn2.py to a Linux binary, E.g.`$ apt install nuitka` then `$` [nuitka](http://nuitka.net/doc/user-manual.html) `--standalone autovpn2.py`. 
 
-Then I run strip against said file. `$` `strip autovpn2.py`.
+Then I run strip against said file. `$ strip autovpn2.py`.
 
 > How safe are free VPN services?
 
