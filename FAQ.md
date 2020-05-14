@@ -1,5 +1,5 @@
 ```diff
-- Note: The script defaults to the US servers.
+- Note: autovpn2 script defaults to the US servers.
 ```
 
 ## [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
