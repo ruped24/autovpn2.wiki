@@ -1,1 +1,1 @@
-# Welcome to the autovpn2 wiki. Home of free VPN.
+# Welcome to the autovpn2 home of free VPN.
