@@ -6,7 +6,7 @@
 
 ## Frequently Asked Questions
 
-> The default USA **US** :us: servers seems to be slow to me, which country is the fastest?
+> The default USA (**US** :us:) servers seems to be slow to me, which country is the fastest?
  
 In my testing, Japan (**JP** :jp:) or Korea Republic (**KR** :kr:) servers seems to be "faster". 
 
