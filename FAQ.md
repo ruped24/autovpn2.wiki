@@ -30,7 +30,7 @@ Then I run strip against said file. `$ strip autovpn2.py`.
 
 I wrote this as a replacement for the original autovpn written in go that's now [deprecated](https://github.com/adtac/autovpn).
 
-The "2" is not to conflict with the original script if installed. 
+The "2" is to not conflict with the original script if installed on said system. 
 
 > How safe are free VPN services?
 
