@@ -12,7 +12,7 @@ In my testing, Japan (**JP** :jp:) or Korea Republic (**KR** :kr:) servers seems
 
 Your mileage may vary (YMMV).
 
-> ALL these servers seems slow.  Is there another "free" VPN that faster?
+> ALL these servers seems slow.  Is there another "free" VPN that's faster?
 
 That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "faster", YMMV.
 
