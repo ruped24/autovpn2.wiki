@@ -8,7 +8,7 @@
 
 > The default US servers seems to be slow to me, which country is the fastest?
  
-In my testing, Japan (JP) or Korea Republic (KR) servers seems to be the "faster". 
+In my testing, Japan (JP) or Korea Republic (KR) servers seems to be "faster". 
 
 Your mileage may vary (YMMV).
 
