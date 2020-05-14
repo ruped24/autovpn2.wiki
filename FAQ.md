@@ -8,7 +8,7 @@
 
 > The default US servers seems to be slow to me, which country is the fastest?
  
-In my testing, Japan(JP) servers seems to be the "fastest". Your mileage may vary (YMMV).
+In my testing, Japan (JP) servers seems to be the "fastest". Your mileage may vary (YMMV).
 
 > ALL these servers seems slow.  Is there another "free" VPN that faster?
 
