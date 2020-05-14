@@ -34,7 +34,7 @@ Then I run strip against said file. `$ strip autovpn2.exe` then `mv autovpn2.exe
 
 > What's with the name and the "2"?
 
-I wrote this as a replacement for the original autovpn written in go that's now in Github's [Digital Haven](https://github.com/adtac/autovpn).
+I wrote this as a replacement for the original [autovpn](https://en.kali.tools/?p=418) written in go that's now in Github's [Digital Haven](https://github.com/adtac/autovpn).
 
 The "2" is to not conflict with the original script if installed on said system. 
 
