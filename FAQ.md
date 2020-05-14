@@ -18,7 +18,7 @@ That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "fa
 
 The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/autovpnbook/src/master/).
 
-> This is a technical question, Why Python 2.7??? It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude!
+> This is a technical question, WHY Python 2.7??? It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude!
 
 Ha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this _one-off_ script.
 
