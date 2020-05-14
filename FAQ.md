@@ -26,6 +26,12 @@ To compile autovpn2.py to a Linux ELF binary:
 
 Then I run strip against said file. `$ strip autovpn2.py`.
 
+> What's with the name and the "2"?
+
+I wrote this as a replacement for the original autovpn written in go that's now [deprecated](https://github.com/adtac/autovpn).
+
+The "2" is not to conflict with the original script if installed. 
+
 > How safe are free VPN services?
 
 Well, I'll leave you with [this](https://lmgtfy.com/?q=How+safe+are+free+VPN+services%3F).
