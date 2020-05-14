@@ -16,11 +16,11 @@ That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "fa
 
 The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/autovpnbook/src/master/).
 
-> This is a technical question, Why Python 2.7???
+> This is a technical question, Why Python 2.7??? It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude!
 
 Ha, The true is, I didn't want to fight (lazy) with Python3's bytes to string conversions for this one-off script.
 
-> What about Python3.x compatibility?
+> What about Python3.x compatibility and security going forward?
 
 Personally, I compile my python 2.x standalone scripts to a Linux ELF 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
 
