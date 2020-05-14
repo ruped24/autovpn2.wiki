@@ -20,7 +20,7 @@ The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/
 
 > This is a technical question, Why Python 2.7??? It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude!
 
-Ha, The true is, I didn't want to fight (choosing my battles;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this one-off script.
+Ha, The true is, I didn't want to fight (choosing my battles;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this _one-off_ script.
 
 > What about Python3.x compatibility and security going forward?
 
