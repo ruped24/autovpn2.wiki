@@ -2,17 +2,17 @@
 
 > The default US servers seems to be slow to me, which country is the fastest?
  
-In my testing, Japan(JP) seems to be the fastest. Your mileage may vary(YMMV).
+In my testing, Japan(JP) seems to be the "fastest". Your mileage may vary(YMMV).
 
 > This seems slow.  Is there another "free" VPN that faster?
 
-That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is faster, YMMV.
+That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "faster", YMMV.
 
 The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/autovpnbook/src/master/).
 
 > This is a technical question, Why Python 2.7???
 
-Ha ha,The true is, I didn't want to fight (lazy) with the bytes to string conversions for this one off script.
+Ha ha,The true is, I didn't want to fight (lazy) with the bytes to string conversions for this one-off script.
 
 > What about Python3.x compatibility?
 
