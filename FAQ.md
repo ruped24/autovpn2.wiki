@@ -24,7 +24,7 @@ Ha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python3]
 
 > What about Python3.x compatibility and security going forward?
 
-Personally, I compile my python 2.x standalone scripts to a Linux ELF 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
+Personally, I compile my Python 2.x standalone scripts to a Linux ELF 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
 
 To compile autovpn2.py to a Linux ELF binary:
 
