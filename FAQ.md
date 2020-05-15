@@ -20,7 +20,7 @@ The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/
 
 > Can I change the default country code?
 
-Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard code in the script.
+![#ffff00](https://placehold.it/15/ffff00/000000?text=+) Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard code in the script.
 
 Change Line [21](https://github.com/ruped24/autovpn2/blob/51fa93dffa1f1ad8c7bfa2364215afa7276f36fd/autovpn2.py#L21) and 
 Line [38](https://github.com/ruped24/autovpn2/blob/51fa93dffa1f1ad8c7bfa2364215afa7276f36fd/autovpn2.py#L38) to the country code (Uppercase) of your choice.
