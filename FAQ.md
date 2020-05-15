@@ -27,7 +27,7 @@ Line [38](https://github.com/ruped24/autovpn2/blob/51fa93dffa1f1ad8c7bfa2364215a
 
 > This is a technical question, WHY Python 2.7???! It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude! :confused:
 
-Haha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this _one-off_ script.
+Haha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this [_one-off_](http://www.wtfpl.net) script.
 
 > What about Python3.x compatibility and security going forward?
 
