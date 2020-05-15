@@ -18,6 +18,13 @@ That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "fa
 
 The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/autovpnbook/src/master/).
 
+> Can I change the default country code?
+
+Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard in the script.
+
+Change Line [21](https://github.com/ruped24/autovpn2/blob/51fa93dffa1f1ad8c7bfa2364215afa7276f36fd/autovpn2.py#L21) and 
+line [38](https://github.com/ruped24/autovpn2/blob/51fa93dffa1f1ad8c7bfa2364215afa7276f36fd/autovpn2.py#L38) to the country code (Upper Case) of your choice.
+
 > This is a technical question, WHY Python 2.7???! It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude! :confused:
 
 Ha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this _one-off_ script.
