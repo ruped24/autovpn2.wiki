@@ -15,4 +15,6 @@ If you want to retry another VPN, then press `y`, if you want to quit, press `n`
 
 ---
 
+[VPN Gate Servers List](https://www.vpngate.net/en/)
+
 #### For more help, see the [FAQ](https://github.com/ruped24/autovpn2/wiki/FAQ) page. 
