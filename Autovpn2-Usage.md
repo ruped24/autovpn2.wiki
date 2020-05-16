@@ -1,6 +1,6 @@
 ###  Usage:
 
-#### To connect to a VPN server type:
+#### To connect to a VPN Gate server type:
 
 E.g. $` sudo autovpn2.py KR`
 
