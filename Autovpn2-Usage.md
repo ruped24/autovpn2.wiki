@@ -13,4 +13,8 @@ To **stop** VPN, press `CTRL + c`.
 
 The autovpn2 will asks if you want to try another VPN.
 
-If you want to retry another VPN, then press `y`, if you want to quit, press `n`. 
+If you want to retry another VPN, then press `y`, if you want to quit, press `n`.
+
+---
+
+#### For more help, see the [FAQ](https://github.com/ruped24/autovpn2/wiki/FAQ) page. 
