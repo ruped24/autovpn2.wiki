@@ -2,7 +2,7 @@
 
 #### To connect to a VPN server type:
 
-E.g. $` sudo autovpn2.py JP`
+E.g. $` sudo autovpn2.py KR`
 
 To **stop** VPN, press `CTRL + c`. 
 
