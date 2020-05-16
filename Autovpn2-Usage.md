@@ -4,7 +4,7 @@
 
 E.g. $` sudo autovpn2.py JP`
 
-To **stop** VPN, press CTRL + c. 
+To **stop** VPN, press `CTRL + c`. 
 
 The autovpn2 will asks if you want to try another VPN.
 
