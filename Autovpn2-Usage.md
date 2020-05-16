@@ -3,9 +3,9 @@
 #### How to connect to a VPN Gate server:
 Use the [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) list to get the country code. 
 
-E.g. Japan (**JP** [:jp:](https://en.wikipedia.org/wiki/Japan))
+E.g. Korea Republic (**KR** [:kr:](https://en.wikipedia.org/wiki/South_Korea))
 
-To **start** the VPN: E.g. $` sudo autovpn2.py JP`
+To **start** the VPN: E.g. $` sudo autovpn2.py KR`
 
 
 
