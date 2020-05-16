@@ -1,5 +1,5 @@
 ```diff
-- Note: autovpn2 script defaults to the US servers. The Japan (JP) servers are faster.
+- Note: autovpn2 script defaults to the US servers. The Japan (JP) servers are preferred.
 ```
 
 ## [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
