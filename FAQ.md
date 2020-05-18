@@ -33,12 +33,6 @@ Haha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python
 
 Personally, I compile my Python 2.x standalone scripts to a Linux [ELF](https://en.wikipedia.org/wiki/Executable_and_Linkable_Format) 64-bit LSB  executable using [Nuitka](http://nuitka.net/).
 
-To compile autovpn2.py to a Linux ELF binary:
-
- E.g.`$ apt install nuitka` then `$` [nuitka](http://nuitka.net/doc/user-manual.html) `--standalone autovpn2.py`. 
-
-Then I run strip against said file. `$ strip autovpn2.exe` then `mv autovpn2.exe autovpn2`
-
 > What's with the name and the "2"?
 
 I wrote this as a drop in replacement for the original [autovpn](https://en.kali.tools/?p=418) written in [Go](https://en.wikipedia.org/wiki/Go_(programming_language)), that's now in Github's [Digital Haven](https://github.com/adtac/autovpn).
