@@ -22,8 +22,8 @@ The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/
 
 ![#ffff00](https://placehold.it/15/ffff00/000000?text=+) Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard code in the script.
 
-Change Line [24](https://github.com/ruped24/autovpn2/blob/328df1d22c8b859d1dbca57adaa48a7ebf784a57/autovpn2.py#L24) and 
-Line [49](https://github.com/ruped24/autovpn2/blob/328df1d22c8b859d1dbca57adaa48a7ebf784a57/autovpn2.py#L49) to the country code (Uppercase) of your choice.
+Change Line [23](https://github.com/ruped24/autovpn2/blob/cb649fdf92b66edd9da620adf7c666edae4cfb2b/autovpn2.py#L23) and 
+Line [48](https://github.com/ruped24/autovpn2/blob/cb649fdf92b66edd9da620adf7c666edae4cfb2b/autovpn2.py#L48) to the country code (Uppercase) of your choice.
 
 > This is a technical question, WHY Python 2.7???! It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude! :confused:
 
