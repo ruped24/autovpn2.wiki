@@ -27,7 +27,7 @@ Line [48](https://github.com/ruped24/autovpn2/blob/cb649fdf92b66edd9da620adf7c66
 
 > How to fix my DNS leak?
 
-Pick one of these free and open [DNS](https://www.lifewire.com/free-and-public-dns-servers-2626062) Servers.
+Pick one of these free and public [DNS](https://www.lifewire.com/free-and-public-dns-servers-2626062) Servers.
 
 > This is a technical question, WHY Python 2.7???! It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude! :confused:
 
