@@ -25,6 +25,10 @@ The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/
 Change Line [23](https://github.com/ruped24/autovpn2/blob/cb649fdf92b66edd9da620adf7c666edae4cfb2b/autovpn2.py#L23) and 
 Line [48](https://github.com/ruped24/autovpn2/blob/cb649fdf92b66edd9da620adf7c666edae4cfb2b/autovpn2.py#L48) to the country code (Uppercase) of your choice.
 
+> How to fix my DNS leak?
+
+Choose one of these [DNS](https://www.lifewire.com/free-and-public-dns-servers-2626062).
+
 > This is a technical question, WHY Python 2.7???! It's [EOL](https://www.python.org/dev/peps/pep-0373/#maintenance-releases) dude! :confused:
 
 Haha, The truth is, I didn't want to fight (_choosing my battles_;) with [Python3](https://www.pythonconverter.com/)'s bytes to string conversions for this [_one-off_](http://www.wtfpl.net) script.
