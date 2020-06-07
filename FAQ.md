@@ -10,12 +10,6 @@
  
 In "my" testing, Japan (**JP** [:jp:](https://en.wikipedia.org/wiki/Japan)) or Korea Republic (**KR** [:kr:](https://en.wikipedia.org/wiki/South_Korea)) servers seems to be "faster". 
 
-Your mileage may vary (YMMV).
-
-> ALL these servers seems slow.  Is there another "free" VPN that's faster?
-
-That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "faster", YMMV.
-
 > Can I change the default country code?
 
 ![#ffff00](https://placehold.it/15/ffff00/000000?text=+) Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard code in the script.
