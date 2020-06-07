@@ -16,8 +16,6 @@ Your mileage may vary (YMMV).
 
 That's a tough one to answer. I think [VPNBook](https://www.vpnbook.com/) is "faster", YMMV.
 
-The VPNBook auto-login script can be found [here](https://bitbucket.org/ruped24/autovpnbook/src/master/).
-
 > Can I change the default country code?
 
 ![#ffff00](https://placehold.it/15/ffff00/000000?text=+) Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard code in the script.
