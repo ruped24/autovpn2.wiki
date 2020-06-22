@@ -17,6 +17,6 @@ If you want to retry another VPN, then press `y`, if you want to quit, press `n`
 
 [**VPN Gate Servers List**](https://www.vpngate.net/en/)
 
-:us: :yellow_circle: :canada: :yellow_circle: :jp: :green_circle: :kr: :green_circle: :th: :green_circle: 
+:us: :yellow_circle: :canada: :yellow_circle: :jp: :green_circle: :kr: :green_circle: :thailand: :green_circle: 
 
 #### For more help, see the [FAQ](https://github.com/ruped24/autovpn2/wiki/FAQ) page. 
