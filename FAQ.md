@@ -14,8 +14,8 @@ In "my" testing, Japan (**JP** [:jp:](https://en.wikipedia.org/wiki/Japan)) or K
 
 ![#ffff00](https://placehold.it/15/ffff00/000000?text=+) Yes, you can change the default [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) standard code in the script.
 
-Change Line [23](https://github.com/ruped24/autovpn2/blob/b6ff9b42c81c5e04ac651d467644f9fe7c515311/autovpn2.py#L23) and 
-Line [48](https://github.com/ruped24/autovpn2/blob/b6ff9b42c81c5e04ac651d467644f9fe7c515311/autovpn2.py#L48) to the country code (Uppercase) of your choice.
+Change Line [23](https://github.com/ruped24/autovpn2/blob/b74cdc800290ad774d2c8578a5bb742d5425bac8/autovpn2.py#L23) and 
+Line [47](https://github.com/ruped24/autovpn2/blob/b74cdc800290ad774d2c8578a5bb742d5425bac8/autovpn2.py#L47) to the country code (Uppercase) of your choice.
 
 > How to fix my DNS leak?
 
