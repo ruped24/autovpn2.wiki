@@ -14,7 +14,7 @@ The autovpn2 script will ask if you want to try another VPN.
 If you want to retry another VPN, then press `y`, if you want to quit, press `n`.
 
 ---
-<details><summary>Expand for Server List</summary>
+<details><summary>Expand for VPN Gate server list</summary>
 <br>
 
 [**VPN Gate Servers List**](https://www.vpngate.net/en/)
