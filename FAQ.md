@@ -42,3 +42,5 @@ The "2" is to not conflict with the original script if installed on said system.
 > How safe are free VPN services?
 
 Well, I'll leave you with [this](https://lmgtfy.com/?q=How+safe+are+free+VPN+services%3F).
+
+***
