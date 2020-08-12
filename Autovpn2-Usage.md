@@ -7,7 +7,7 @@ E.g. Korea Republic (**KR** [:kr:](https://en.wikipedia.org/wiki/South_Korea))
 
 To **start** the VPN: E.g. ` sudo autovpn2 KR`
 
-To **stop** the VPN: Press `CTRL + c`. 
+To **stop** the VPN: Press <kbd>CTRL + c</kbd>. 
 
 The autovpn2 script will ask if you want to try another VPN.
 
