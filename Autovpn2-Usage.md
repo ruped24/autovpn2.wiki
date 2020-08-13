@@ -6,7 +6,7 @@ Use the [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) list to get the c
 <details><summary>Expand for VPN Gate servers list</summary>
 <br>
 
- ► [**VPN Gate Servers List**](https://www.vpngate.net/en/)
+[► **VPN Gate Servers List**](https://www.vpngate.net/en/)
 
 </details>
 
