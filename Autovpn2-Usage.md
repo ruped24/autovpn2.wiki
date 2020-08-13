@@ -17,9 +17,7 @@ If you want to retry another VPN, then press <kbd>y</kbd>, if you want to quit, 
 <details><summary>Expand for VPN Gate servers list</summary>
 <br>
 
-[**VPN Gate Servers List**](https://www.vpngate.net/en/)
-
-:us: :yellow_circle: :canada: :yellow_circle: :jp: :green_circle: :kr: :green_circle: :thailand: :green_circle: 
+ ► [**VPN Gate Servers List**](https://www.vpngate.net/en/)
 
 </details>
 
