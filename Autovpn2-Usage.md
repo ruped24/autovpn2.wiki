@@ -11,7 +11,7 @@ To **stop** the VPN: Press <kbd>CTRL + c</kbd>
 
 The autovpn2 script will ask if you want to try another VPN.
 
-If you want to retry another VPN, then press <kbd>y</kbd>, if you want to quit, press <kbd>n</kbd>.
+If you want to retry another VPN, then press <kbd>y</kbd>, if you want to quit, press <kbd>n</kbd>
 
 ---
 <details><summary>Expand for VPN Gate servers list</summary>
