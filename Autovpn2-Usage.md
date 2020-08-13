@@ -3,6 +3,13 @@
 #### How to connect to a VPN Gate server:
 Use the [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) list to get the country code. 
 
+<details><summary>Expand for VPN Gate servers list</summary>
+<br>
+
+ ► [**VPN Gate Servers List**](https://www.vpngate.net/en/)
+
+</details>
+
 E.g. Korea Republic (**KR** [:kr:](https://en.wikipedia.org/wiki/South_Korea))
 
 To **start** the VPN: E.g. ` sudo autovpn2 KR`
@@ -14,12 +21,6 @@ The autovpn2 script will ask if you want to try another VPN.
 If you want to retry another VPN, then press <kbd>y</kbd>, if you want to quit, press <kbd>n</kbd>
 
 ---
-<details><summary>Expand for VPN Gate servers list</summary>
-<br>
-
- ► [**VPN Gate Servers List**](https://www.vpngate.net/en/)
-
-</details>
 
  ► **For more help, see the [FAQ](https://github.com/ruped24/autovpn2/wiki/FAQ) page**.
 
