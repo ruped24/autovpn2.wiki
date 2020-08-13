@@ -10,9 +10,9 @@ Use the [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) list to get the c
 
 </details>
 
-E.g. Korea Republic (**KR** [:kr:](https://en.wikipedia.org/wiki/South_Korea))
+_E.g._ Korea Republic (**KR** [:kr:](https://en.wikipedia.org/wiki/South_Korea))
 
-To **start** the VPN: E.g. ` sudo autovpn2 KR`
+To **start** the VPN: _E.g._ ` sudo autovpn2 KR`
 
 To **stop** the VPN: Press <kbd>CTRL + c</kbd> 
 
