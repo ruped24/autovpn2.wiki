@@ -7,6 +7,9 @@
 ---
 
 ## Frequently Asked Questions
+<details>
+<summary>Expand for Frequently Asked Questions</summary>
+<br>
 
 > The default USA (**US** [:us:](https://en.wikipedia.org/wiki/United_States)) servers seems to be slow to me, which country is the fastest?
  
@@ -44,5 +47,7 @@ The "2" is to not conflict with the original script if installed on said system.
 > How safe are free VPN services?
 
 Well, I'll leave you with [this](https://lmgtfy.com/?q=How+safe+are+free+VPN+services%3F).
+
+</details>
 
 ***
