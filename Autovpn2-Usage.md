@@ -23,4 +23,4 @@ If you want to retry another VPN, then press <kbd>y</kbd>, if you want to quit, 
 
 </details>
 
-#### For more help, see the [FAQ](https://github.com/ruped24/autovpn2/wiki/FAQ) page.
+ ► **For more help, see the [FAQ](https://github.com/ruped24/autovpn2/wiki/FAQ) page**.
