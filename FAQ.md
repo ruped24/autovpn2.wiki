@@ -49,6 +49,6 @@ Well, I'll leave you with [this](https://lmgtfy.com/?q=How+safe+are+free+VPN+ser
 
 ***
 
-## [Excellent Firefox Privacy Add-ons](https://www.privacytools.io/browsers/#addons)
+► [**Excellent Firefox Privacy Add-ons**](https://www.privacytools.io/browsers/#addons)
 
 ***
